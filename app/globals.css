@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0d0d10;
+  --bg-card: #151518;
+  --bg-card-hover: #1a1a1f;
+  --text: #fafafa;
+  --text-muted: #6e7681;
+  --text-secondary: #a0a0a0;
+  --border: rgba(255, 255, 255, 0.06);
+  --accent: #22c55e;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
