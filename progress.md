@@ -58,8 +58,11 @@ Build a personal dashboard to track what Battless is working on, hosted on Verce
 ### Progress Log
 
 **Iteration 0** — Interview complete, specs written, plan created.
+**Iteration 1-6** — Scaffolded Next.js, built components, styled, deployed to Vercel.
+
+**RALPH_DONE** — Dashboard deployed and working at https://battless-dashboard.vercel.app
 
 ---
 
 ## Current State
-Ready to start Iteration 1: Scaffold Next.js project.
+✅ Project complete. Dashboard tracking active.
